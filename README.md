@@ -135,6 +135,7 @@
 - [JWT Debugger](https://chrome.google.com/webstore/detail/jwt-debugger/ppmmlchacdbknfphdeafcbmklcghghmd) - Chrome Extenstion for debugging JWT.
 - [JSONWebToken.io](https://www.jsonwebtoken.io/) - Encode or Decode JWTs online.
 - [JWT Inspector](https://www.jwtinspector.io/) - Chrome Extension to inspect JWT.
+- [money-jwt-crypto-mcp](https://github.com/mheci/money-jwt-crypto-mcp) - Zero-dependency MCP server and edge toolkit to decode, lint claims and weak secrets, and verify HS/RS/PS/ES JWT signatures.
 
 ## Tutorials
 
